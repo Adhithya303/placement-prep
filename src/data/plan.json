@@ -1,0 +1,3323 @@
+{
+ "schemaVersion": 2,
+ "startDate": "2026-12-12",
+ "endDate": "2027-01-17",
+ "bufferEnd": "2027-01-25",
+ "phases": [
+  {
+   "id": "p1",
+   "name": "OOPS + DSA foundations",
+   "from": "2026-12-12",
+   "to": "2026-12-25"
+  },
+  {
+   "id": "p2",
+   "name": "OS + advanced DSA",
+   "from": "2026-12-26",
+   "to": "2027-01-04"
+  },
+  {
+   "id": "p3",
+   "name": "DP, greedy, graphs, system design",
+   "from": "2027-01-05",
+   "to": "2027-01-14"
+  },
+  {
+   "id": "p4",
+   "name": "Mock OAs + final revision",
+   "from": "2027-01-15",
+   "to": "2027-01-17"
+  },
+  {
+   "id": "buffer",
+   "name": "Buffer and placement window",
+   "from": "2027-01-18",
+   "to": "2027-01-25"
+  }
+ ],
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-12-12",
+   "phase": "p1",
+   "oopsOrOsTopic": "Intro to OOP, four pillars",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d01-c1",
+     "title": "Two Sum",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Two%20Sum",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d01-c2",
+     "title": "Contains Duplicate",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Contains%20Duplicate",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d01-c3",
+     "title": "Remove Element",
+     "platform": "LeetCode",
+     "num": 27,
+     "url": "https://leetcode.com/problemset/?search=Remove%20Element",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d01-c4",
+     "title": "Single Number",
+     "platform": "LeetCode",
+     "num": 136,
+     "url": "https://leetcode.com/problemset/?search=Single%20Number",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d01-s1",
+     "title": "Best Time to Buy and Sell Stock",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Best%20Time%20to%20Buy%20and%20Sell%20Stock",
+     "verify": true
+    },
+    {
+     "id": "d01-s2",
+     "title": "Left Rotation",
+     "platform": "HackerRank",
+     "url": "https://www.hackerrank.com/search?q=Left%20Rotation",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d01-subject",
+     "label": "Intro to OOP, four pillars",
+     "minutes": 60,
+     "required": true
+    },
+    {
+     "id": "d01-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "date": "2026-12-13",
+   "phase": "p1",
+   "oopsOrOsTopic": "Classes, objects, constructors, destructors",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d02-c1",
+     "title": "Maximum Subarray",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Maximum%20Subarray",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d02-c2",
+     "title": "Product of Array Except Self",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Product%20of%20Array%20Except%20Self",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d02-c3",
+     "title": "Maximum Sum Circular Subarray",
+     "platform": "LeetCode",
+     "num": 918,
+     "url": "https://leetcode.com/problemset/?search=Maximum%20Sum%20Circular%20Subarray",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d02-c4",
+     "title": "First Missing Positive",
+     "platform": "LeetCode",
+     "num": 41,
+     "url": "https://leetcode.com/problemset/?search=First%20Missing%20Positive",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d02-s1",
+     "title": "Kadane's Algorithm",
+     "platform": "GeeksforGeeks",
+     "url": "https://www.geeksforgeeks.org/search/?gq=Kadane's%20Algorithm",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d02-subject",
+     "label": "Classes, objects, constructors, destructors",
+     "minutes": 60,
+     "required": true
+    },
+    {
+     "id": "d02-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "date": "2026-12-14",
+   "phase": "p1",
+   "oopsOrOsTopic": "Encapsulation, access specifiers",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d03-c1",
+     "title": "Valid Anagram",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Valid%20Anagram",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d03-c2",
+     "title": "Group Anagrams",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Group%20Anagrams",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d03-c3",
+     "title": "Contains Duplicate II",
+     "platform": "LeetCode",
+     "num": 219,
+     "url": "https://leetcode.com/problemset/?search=Contains%20Duplicate%20II",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d03-c4",
+     "title": "4Sum II",
+     "platform": "LeetCode",
+     "num": 454,
+     "url": "https://leetcode.com/problemset/?search=4Sum%20II",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d03-s1",
+     "title": "Top K Frequent Elements",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Top%20K%20Frequent%20Elements",
+     "verify": true
+    },
+    {
+     "id": "d03-s2",
+     "title": "Two Strings",
+     "platform": "HackerRank",
+     "url": "https://www.hackerrank.com/search?q=Two%20Strings",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d03-subject",
+     "label": "Encapsulation, access specifiers",
+     "minutes": 60,
+     "required": true
+    },
+    {
+     "id": "d03-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "date": "2026-12-15",
+   "phase": "p1",
+   "oopsOrOsTopic": "Abstraction, pure virtual functions",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d04-c1",
+     "title": "Valid Palindrome",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Valid%20Palindrome",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d04-c2",
+     "title": "Two Sum II",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Two%20Sum%20II",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d04-c3",
+     "title": "Valid Palindrome II",
+     "platform": "LeetCode",
+     "num": 680,
+     "url": "https://leetcode.com/problemset/?search=Valid%20Palindrome%20II",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d04-c4",
+     "title": "3Sum Closest",
+     "platform": "LeetCode",
+     "num": 16,
+     "url": "https://leetcode.com/problemset/?search=3Sum%20Closest",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d04-s1",
+     "title": "Remove Duplicates from Sorted Array",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Remove%20Duplicates%20from%20Sorted%20Array",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d04-subject",
+     "label": "Abstraction, pure virtual functions",
+     "minutes": 60,
+     "required": true
+    },
+    {
+     "id": "d04-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "date": "2026-12-16",
+   "phase": "p1",
+   "oopsOrOsTopic": "Inheritance (all types)",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d05-c1",
+     "title": "3Sum",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=3Sum",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d05-c2",
+     "title": "Container With Most Water",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Container%20With%20Most%20Water",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d05-c3",
+     "title": "4Sum",
+     "platform": "LeetCode",
+     "num": 18,
+     "url": "https://leetcode.com/problemset/?search=4Sum",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d05-c4",
+     "title": "3Sum Smaller",
+     "platform": "LeetCode",
+     "num": 259,
+     "url": "https://leetcode.com/problemset/?search=3Sum%20Smaller",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d05-s1",
+     "title": "Trapping Rain Water",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Trapping%20Rain%20Water",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d05-subject",
+     "label": "Inheritance (all types)",
+     "minutes": 60,
+     "required": true
+    },
+    {
+     "id": "d05-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 6,
+   "date": "2026-12-17",
+   "phase": "p1",
+   "oopsOrOsTopic": "Polymorphism",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d06-c1",
+     "title": "Maximum Average Subarray I",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Maximum%20Average%20Subarray%20I",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d06-c2",
+     "title": "Permutation in String",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Permutation%20in%20String",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d06-c3",
+     "title": "Subarrays of Size K with Average ≥ Threshold",
+     "platform": "LeetCode",
+     "num": 1343,
+     "url": "https://leetcode.com/problemset/?search=Subarrays%20of%20Size%20K%20with%20Average%20%E2%89%A5%20Threshold",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d06-c4",
+     "title": "Max Vowels in a Substring of Length K",
+     "platform": "LeetCode",
+     "num": 1456,
+     "url": "https://leetcode.com/problemset/?search=Max%20Vowels%20in%20a%20Substring%20of%20Length%20K",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d06-s1",
+     "title": "First Negative Integer in Every Window",
+     "platform": "GeeksforGeeks",
+     "url": "https://www.geeksforgeeks.org/search/?gq=First%20Negative%20Integer%20in%20Every%20Window",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d06-subject",
+     "label": "Polymorphism",
+     "minutes": 60,
+     "required": true
+    },
+    {
+     "id": "d06-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 7,
+   "date": "2026-12-18",
+   "phase": "p1",
+   "oopsOrOsTopic": "Overloading vs overriding",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d07-c1",
+     "title": "Longest Substring Without Repeating Characters",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Longest%20Substring%20Without%20Repeating%20Characters",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d07-c2",
+     "title": "Minimum Size Subarray Sum",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Minimum%20Size%20Subarray%20Sum",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d07-c3",
+     "title": "Longest Subarray of 1's After Deleting One Element",
+     "platform": "LeetCode",
+     "num": 1493,
+     "url": "https://leetcode.com/problemset/?search=Longest%20Subarray%20of%201's%20After%20Deleting%20One%20Element",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d07-c4",
+     "title": "Subarray Product Less Than K",
+     "platform": "LeetCode",
+     "num": 713,
+     "url": "https://leetcode.com/problemset/?search=Subarray%20Product%20Less%20Than%20K",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d07-s1",
+     "title": "Fruit Into Baskets",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Fruit%20Into%20Baskets",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d07-subject",
+     "label": "Overloading vs overriding",
+     "minutes": 60,
+     "required": true
+    },
+    {
+     "id": "d07-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 8,
+   "date": "2026-12-19",
+   "phase": "p1",
+   "oopsOrOsTopic": "Association, aggregation, composition",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d08-c1",
+     "title": "Longest Common Prefix",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Longest%20Common%20Prefix",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d08-c2",
+     "title": "Reverse Words in a String",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Reverse%20Words%20in%20a%20String",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d08-c3",
+     "title": "Isomorphic Strings",
+     "platform": "LeetCode",
+     "num": 205,
+     "url": "https://leetcode.com/problemset/?search=Isomorphic%20Strings",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d08-c4",
+     "title": "String to Integer atoi",
+     "platform": "LeetCode",
+     "num": 8,
+     "url": "https://leetcode.com/problemset/?search=String%20to%20Integer%20atoi",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d08-s1",
+     "title": "Roman to Integer",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Roman%20to%20Integer",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d08-subject",
+     "label": "Association, aggregation, composition",
+     "minutes": 60,
+     "required": true
+    },
+    {
+     "id": "d08-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 9,
+   "date": "2026-12-20",
+   "phase": "p1",
+   "oopsOrOsTopic": "Abstract classes vs interfaces",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d09-c1",
+     "title": "Find All Anagrams in a String",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Find%20All%20Anagrams%20in%20a%20String",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d09-c2",
+     "title": "Longest Palindromic Substring",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Longest%20Palindromic%20Substring",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d09-c3",
+     "title": "Palindromic Substrings",
+     "platform": "LeetCode",
+     "num": 647,
+     "url": "https://leetcode.com/problemset/?search=Palindromic%20Substrings",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d09-c4",
+     "title": "Remove K Digits",
+     "platform": "LeetCode",
+     "num": 402,
+     "url": "https://leetcode.com/problemset/?search=Remove%20K%20Digits",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d09-s1",
+     "title": "Count Occurrences of Anagrams",
+     "platform": "GeeksforGeeks",
+     "url": "https://www.geeksforgeeks.org/search/?gq=Count%20Occurrences%20of%20Anagrams",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d09-subject",
+     "label": "Abstract classes vs interfaces",
+     "minutes": 60,
+     "required": true
+    },
+    {
+     "id": "d09-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 10,
+   "date": "2026-12-21",
+   "phase": "p1",
+   "oopsOrOsTopic": "static, const, this, friend",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d10-c1",
+     "title": "Subarray Sum Equals K",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Subarray%20Sum%20Equals%20K",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d10-c2",
+     "title": "Find Pivot Index",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Find%20Pivot%20Index",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d10-c3",
+     "title": "Subarray Sums Divisible by K",
+     "platform": "LeetCode",
+     "num": 974,
+     "url": "https://leetcode.com/problemset/?search=Subarray%20Sums%20Divisible%20by%20K",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d10-c4",
+     "title": "Continuous Subarray Sum",
+     "platform": "LeetCode",
+     "num": 523,
+     "url": "https://leetcode.com/problemset/?search=Continuous%20Subarray%20Sum",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d10-s1",
+     "title": "Contiguous Array",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Contiguous%20Array",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d10-subject",
+     "label": "static, const, this, friend",
+     "minutes": 60,
+     "required": true
+    },
+    {
+     "id": "d10-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 11,
+   "date": "2026-12-22",
+   "phase": "p1",
+   "oopsOrOsTopic": "Exception handling",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d11-c1",
+     "title": "Binary Search",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Binary%20Search",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d11-c2",
+     "title": "Find First and Last Position",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Find%20First%20and%20Last%20Position",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d11-c3",
+     "title": "Search in Rotated Sorted Array",
+     "platform": "LeetCode",
+     "num": 33,
+     "url": "https://leetcode.com/problemset/?search=Search%20in%20Rotated%20Sorted%20Array",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d11-c4",
+     "title": "Find Minimum in Rotated Sorted Array",
+     "platform": "LeetCode",
+     "num": 153,
+     "url": "https://leetcode.com/problemset/?search=Find%20Minimum%20in%20Rotated%20Sorted%20Array",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d11-s1",
+     "title": "Search Insert Position",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Search%20Insert%20Position",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d11-subject",
+     "label": "Exception handling",
+     "minutes": 60,
+     "required": true
+    },
+    {
+     "id": "d11-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 12,
+   "date": "2026-12-23",
+   "phase": "p1",
+   "oopsOrOsTopic": "Object lifecycle, copy constructor, RAII",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d12-c1",
+     "title": "Koko Eating Bananas",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Koko%20Eating%20Bananas",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d12-c2",
+     "title": "Allocate Minimum Pages",
+     "platform": "GeeksforGeeks",
+     "url": "https://www.geeksforgeeks.org/search/?gq=Allocate%20Minimum%20Pages",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d12-c3",
+     "title": "Split Array Largest Sum",
+     "platform": "LeetCode",
+     "num": 410,
+     "url": "https://leetcode.com/problemset/?search=Split%20Array%20Largest%20Sum",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d12-c4",
+     "title": "Minimum Days to Make m Bouquets",
+     "platform": "LeetCode",
+     "num": 1482,
+     "url": "https://leetcode.com/problemset/?search=Minimum%20Days%20to%20Make%20m%20Bouquets",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d12-s1",
+     "title": "Capacity to Ship Packages",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Capacity%20to%20Ship%20Packages",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d12-subject",
+     "label": "Object lifecycle, copy constructor, RAII",
+     "minutes": 60,
+     "required": true
+    },
+    {
+     "id": "d12-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 13,
+   "date": "2026-12-24",
+   "phase": "p1",
+   "oopsOrOsTopic": "SOLID principles",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d13-c1",
+     "title": "Sort Colors",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Sort%20Colors",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d13-c2",
+     "title": "Spiral Matrix",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Spiral%20Matrix",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d13-c3",
+     "title": "Set Matrix Zeroes",
+     "platform": "LeetCode",
+     "num": 73,
+     "url": "https://leetcode.com/problemset/?search=Set%20Matrix%20Zeroes",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d13-c4",
+     "title": "Next Permutation",
+     "platform": "LeetCode",
+     "num": 31,
+     "url": "https://leetcode.com/problemset/?search=Next%20Permutation",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d13-s1",
+     "title": "Rotate Image",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Rotate%20Image",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d13-subject",
+     "label": "SOLID principles",
+     "minutes": 60,
+     "required": true
+    },
+    {
+     "id": "d13-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 14,
+   "date": "2026-12-25",
+   "phase": "p1",
+   "oopsOrOsTopic": "OOPS revision and mock",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d14-c1",
+     "title": "3Sum",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=3Sum",
+     "verify": true,
+     "origin": "revision"
+    },
+    {
+     "id": "d14-c2",
+     "title": "Subarray Sum Equals K",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Subarray%20Sum%20Equals%20K",
+     "verify": true,
+     "origin": "revision"
+    },
+    {
+     "id": "d14-c3",
+     "title": "Find the Duplicate Number",
+     "platform": "LeetCode",
+     "num": 287,
+     "url": "https://leetcode.com/problemset/?search=Find%20the%20Duplicate%20Number",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d14-c4",
+     "title": "Single Element in a Sorted Array",
+     "platform": "LeetCode",
+     "num": 540,
+     "url": "https://leetcode.com/problemset/?search=Single%20Element%20in%20a%20Sorted%20Array",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d14-s1",
+     "title": "Timed mixed set",
+     "platform": "Self"
+    },
+    {
+     "id": "d14-s2",
+     "title": "Revisit 3 failed problems",
+     "platform": "Self"
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d14-subject",
+     "label": "OOPS revision and mock",
+     "minutes": 60,
+     "required": true
+    },
+    {
+     "id": "d14-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 15,
+   "date": "2026-12-26",
+   "phase": "p2",
+   "oopsOrOsTopic": "OS intro, kernel, system calls",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d15-c1",
+     "title": "Reverse Linked List",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Reverse%20Linked%20List",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d15-c2",
+     "title": "Middle of the Linked List",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Middle%20of%20the%20Linked%20List",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d15-c3",
+     "title": "Reverse Linked List II",
+     "platform": "LeetCode",
+     "num": 92,
+     "url": "https://leetcode.com/problemset/?search=Reverse%20Linked%20List%20II",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d15-c4",
+     "title": "Rotate List",
+     "platform": "LeetCode",
+     "num": 61,
+     "url": "https://leetcode.com/problemset/?search=Rotate%20List",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d15-s1",
+     "title": "Linked List Cycle",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Linked%20List%20Cycle",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d15-subject",
+     "label": "OS intro, kernel, system calls",
+     "minutes": 60,
+     "required": true
+    },
+    {
+     "id": "d15-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 16,
+   "date": "2026-12-27",
+   "phase": "p2",
+   "oopsOrOsTopic": "Processes, PCB, context switching",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d16-c1",
+     "title": "Merge Two Sorted Lists",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Merge%20Two%20Sorted%20Lists",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d16-c2",
+     "title": "Remove Nth Node From End",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Remove%20Nth%20Node%20From%20End",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d16-c3",
+     "title": "Remove Duplicates from Sorted List II",
+     "platform": "LeetCode",
+     "num": 82,
+     "url": "https://leetcode.com/problemset/?search=Remove%20Duplicates%20from%20Sorted%20List%20II",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d16-c4",
+     "title": "Merge k Sorted Lists",
+     "platform": "LeetCode",
+     "num": 23,
+     "url": "https://leetcode.com/problemset/?search=Merge%20k%20Sorted%20Lists",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d16-s1",
+     "title": "Linked List Cycle II",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Linked%20List%20Cycle%20II",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d16-subject",
+     "label": "Processes, PCB, context switching",
+     "minutes": 60,
+     "required": true
+    },
+    {
+     "id": "d16-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 17,
+   "date": "2026-12-28",
+   "phase": "p2",
+   "oopsOrOsTopic": "Threads, multithreading",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d17-c1",
+     "title": "Valid Parentheses",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Valid%20Parentheses",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d17-c2",
+     "title": "Min Stack",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Min%20Stack",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d17-c3",
+     "title": "Largest Rectangle in Histogram",
+     "platform": "LeetCode",
+     "num": 84,
+     "url": "https://leetcode.com/problemset/?search=Largest%20Rectangle%20in%20Histogram",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d17-c4",
+     "title": "Basic Calculator",
+     "platform": "LeetCode",
+     "num": 224,
+     "url": "https://leetcode.com/problemset/?search=Basic%20Calculator",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d17-s1",
+     "title": "Daily Temperatures",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Daily%20Temperatures",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d17-subject",
+     "label": "Threads, multithreading",
+     "minutes": 60,
+     "required": true
+    },
+    {
+     "id": "d17-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 18,
+   "date": "2026-12-29",
+   "phase": "p2",
+   "oopsOrOsTopic": "CPU scheduling",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d18-c1",
+     "title": "Implement Queue using Stacks",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Implement%20Queue%20using%20Stacks",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d18-c2",
+     "title": "Sliding Window Maximum",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Sliding%20Window%20Maximum",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d18-c3",
+     "title": "Number of Recent Calls",
+     "platform": "LeetCode",
+     "num": 933,
+     "url": "https://leetcode.com/problemset/?search=Number%20of%20Recent%20Calls",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d18-c4",
+     "title": "Design Circular Queue",
+     "platform": "LeetCode",
+     "num": 622,
+     "url": "https://leetcode.com/problemset/?search=Design%20Circular%20Queue",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d18-s1",
+     "title": "Next Greater Element I",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Next%20Greater%20Element%20I",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d18-subject",
+     "label": "CPU scheduling",
+     "minutes": 60,
+     "required": true
+    },
+    {
+     "id": "d18-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 19,
+   "date": "2026-12-30",
+   "phase": "p2",
+   "oopsOrOsTopic": "Synchronisation",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d19-c1",
+     "title": "Subsets",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Subsets",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d19-c2",
+     "title": "Combination Sum",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Combination%20Sum",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d19-c3",
+     "title": "Letter Combinations of a Phone Number",
+     "platform": "LeetCode",
+     "num": 17,
+     "url": "https://leetcode.com/problemset/?search=Letter%20Combinations%20of%20a%20Phone%20Number",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d19-c4",
+     "title": "Generate Parentheses",
+     "platform": "LeetCode",
+     "num": 22,
+     "url": "https://leetcode.com/problemset/?search=Generate%20Parentheses",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d19-s1",
+     "title": "Permutations",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Permutations",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d19-subject",
+     "label": "Synchronisation",
+     "minutes": 60,
+     "required": true
+    },
+    {
+     "id": "d19-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 20,
+   "date": "2026-12-31",
+   "phase": "p2",
+   "oopsOrOsTopic": "Deadlocks",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d20-c1",
+     "title": "Maximum Depth of Binary Tree",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Maximum%20Depth%20of%20Binary%20Tree",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d20-c2",
+     "title": "Binary Tree Level Order Traversal",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Binary%20Tree%20Level%20Order%20Traversal",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d20-c3",
+     "title": "Path Sum",
+     "platform": "LeetCode",
+     "num": 112,
+     "url": "https://leetcode.com/problemset/?search=Path%20Sum",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d20-c4",
+     "title": "Sum Root to Leaf Numbers",
+     "platform": "LeetCode",
+     "num": 129,
+     "url": "https://leetcode.com/problemset/?search=Sum%20Root%20to%20Leaf%20Numbers",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d20-s1",
+     "title": "Invert Binary Tree",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Invert%20Binary%20Tree",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d20-subject",
+     "label": "Deadlocks",
+     "minutes": 60,
+     "required": true
+    },
+    {
+     "id": "d20-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 21,
+   "date": "2027-01-01",
+   "phase": "p2",
+   "oopsOrOsTopic": "Memory management",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d21-c1",
+     "title": "Validate BST",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Validate%20BST",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d21-c2",
+     "title": "Kth Largest Element in an Array",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Kth%20Largest%20Element%20in%20an%20Array",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d21-c3",
+     "title": "Search in a BST",
+     "platform": "LeetCode",
+     "num": 700,
+     "url": "https://leetcode.com/problemset/?search=Search%20in%20a%20BST",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d21-c4",
+     "title": "K Closest Points to Origin",
+     "platform": "LeetCode",
+     "num": 973,
+     "url": "https://leetcode.com/problemset/?search=K%20Closest%20Points%20to%20Origin",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d21-s1",
+     "title": "Kth Smallest Element in a BST",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Kth%20Smallest%20Element%20in%20a%20BST",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d21-subject",
+     "label": "Memory management",
+     "minutes": 60,
+     "required": true
+    },
+    {
+     "id": "d21-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 22,
+   "date": "2027-01-02",
+   "phase": "p2",
+   "oopsOrOsTopic": "Virtual memory, page replacement",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d22-c1",
+     "title": "Number of Islands",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Number%20of%20Islands",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d22-c2",
+     "title": "Flood Fill",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Flood%20Fill",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d22-c3",
+     "title": "Surrounded Regions",
+     "platform": "LeetCode",
+     "num": 130,
+     "url": "https://leetcode.com/problemset/?search=Surrounded%20Regions",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d22-c4",
+     "title": "Clone Graph",
+     "platform": "LeetCode",
+     "num": 133,
+     "url": "https://leetcode.com/problemset/?search=Clone%20Graph",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d22-s1",
+     "title": "Find if Path Exists in Graph",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Find%20if%20Path%20Exists%20in%20Graph",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d22-subject",
+     "label": "Virtual memory, page replacement",
+     "minutes": 60,
+     "required": true
+    },
+    {
+     "id": "d22-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 23,
+   "date": "2027-01-03",
+   "phase": "p2",
+   "oopsOrOsTopic": "File systems, disk scheduling",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d23-c1",
+     "title": "Course Schedule",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Course%20Schedule",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d23-c2",
+     "title": "Rotting Oranges",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Rotting%20Oranges",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d23-c3",
+     "title": "Course Schedule II",
+     "platform": "LeetCode",
+     "num": 210,
+     "url": "https://leetcode.com/problemset/?search=Course%20Schedule%20II",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d23-c4",
+     "title": "Shortest Path in Binary Matrix",
+     "platform": "LeetCode",
+     "num": 1091,
+     "url": "https://leetcode.com/problemset/?search=Shortest%20Path%20in%20Binary%20Matrix",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d23-s1",
+     "title": "Dijkstra",
+     "platform": "GeeksforGeeks",
+     "url": "https://www.geeksforgeeks.org/search/?gq=Dijkstra",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d23-subject",
+     "label": "File systems, disk scheduling",
+     "minutes": 60,
+     "required": true
+    },
+    {
+     "id": "d23-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 24,
+   "date": "2027-01-04",
+   "phase": "p2",
+   "oopsOrOsTopic": "OS revision and mock",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d24-c1",
+     "title": "Climbing Stairs",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Climbing%20Stairs",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d24-c2",
+     "title": "Min Cost Climbing Stairs",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Min%20Cost%20Climbing%20Stairs",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d24-c3",
+     "title": "Divisor Game",
+     "platform": "LeetCode",
+     "num": 1025,
+     "url": "https://leetcode.com/problemset/?search=Divisor%20Game",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d24-c4",
+     "title": "Counting Bits",
+     "platform": "LeetCode",
+     "num": 338,
+     "url": "https://leetcode.com/problemset/?search=Counting%20Bits",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d24-s1",
+     "title": "House Robber",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=House%20Robber",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d24-subject",
+     "label": "OS revision and mock",
+     "minutes": 60,
+     "required": true
+    },
+    {
+     "id": "d24-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 25,
+   "date": "2027-01-05",
+   "phase": "p3",
+   "oopsOrOsTopic": "DP intro, memoisation, tabulation",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d25-c1",
+     "title": "House Robber",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=House%20Robber",
+     "verify": true,
+     "origin": "revision"
+    },
+    {
+     "id": "d25-c2",
+     "title": "Fibonacci Number",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Fibonacci%20Number",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d25-c3",
+     "title": "Number of Dice Rolls With Target Sum",
+     "platform": "LeetCode",
+     "num": 1155,
+     "url": "https://leetcode.com/problemset/?search=Number%20of%20Dice%20Rolls%20With%20Target%20Sum",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d25-c4",
+     "title": "Ugly Number II",
+     "platform": "LeetCode",
+     "num": 264,
+     "url": "https://leetcode.com/problemset/?search=Ugly%20Number%20II",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d25-s1",
+     "title": "Delete and Earn",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Delete%20and%20Earn",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d25-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 26,
+   "date": "2027-01-06",
+   "phase": "p3",
+   "oopsOrOsTopic": "1D DP, state and transition",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d26-c1",
+     "title": "House Robber II",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=House%20Robber%20II",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d26-c2",
+     "title": "Decode Ways",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Decode%20Ways",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d26-c3",
+     "title": "Minimum Cost For Tickets",
+     "platform": "LeetCode",
+     "num": 983,
+     "url": "https://leetcode.com/problemset/?search=Minimum%20Cost%20For%20Tickets",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d26-c4",
+     "title": "Longest Turbulent Subarray",
+     "platform": "LeetCode",
+     "num": 978,
+     "url": "https://leetcode.com/problemset/?search=Longest%20Turbulent%20Subarray",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d26-s1",
+     "title": "Coin Change",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Coin%20Change",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d26-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 27,
+   "date": "2027-01-07",
+   "phase": "p3",
+   "oopsOrOsTopic": "Grid DP",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d27-c1",
+     "title": "Unique Paths",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Unique%20Paths",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d27-c2",
+     "title": "Minimum Path Sum",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Minimum%20Path%20Sum",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d27-c3",
+     "title": "Minimum Falling Path Sum",
+     "platform": "LeetCode",
+     "num": 931,
+     "url": "https://leetcode.com/problemset/?search=Minimum%20Falling%20Path%20Sum",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d27-c4",
+     "title": "Minimum Score Triangulation of Polygon",
+     "platform": "LeetCode",
+     "num": 1039,
+     "url": "https://leetcode.com/problemset/?search=Minimum%20Score%20Triangulation%20of%20Polygon",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d27-s1",
+     "title": "Unique Paths II",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Unique%20Paths%20II",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d27-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 28,
+   "date": "2027-01-08",
+   "phase": "p3",
+   "oopsOrOsTopic": "0/1 knapsack, subset sum",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d28-c1",
+     "title": "Partition Equal Subset Sum",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Partition%20Equal%20Subset%20Sum",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d28-c2",
+     "title": "Target Sum",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Target%20Sum",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d28-c3",
+     "title": "Last Stone Weight II",
+     "platform": "LeetCode",
+     "num": 1049,
+     "url": "https://leetcode.com/problemset/?search=Last%20Stone%20Weight%20II",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d28-c4",
+     "title": "Coin Change II",
+     "platform": "LeetCode",
+     "num": 518,
+     "url": "https://leetcode.com/problemset/?search=Coin%20Change%20II",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d28-s1",
+     "title": "Ones and Zeroes",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Ones%20and%20Zeroes",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d28-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 29,
+   "date": "2027-01-09",
+   "phase": "p3",
+   "oopsOrOsTopic": "LIS, LCS, string DP",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d29-c1",
+     "title": "Longest Increasing Subsequence",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Longest%20Increasing%20Subsequence",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d29-c2",
+     "title": "Longest Common Subsequence",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Longest%20Common%20Subsequence",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d29-c3",
+     "title": "Number of Longest Increasing Subsequences",
+     "platform": "LeetCode",
+     "num": 673,
+     "url": "https://leetcode.com/problemset/?search=Number%20of%20Longest%20Increasing%20Subsequences",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d29-c4",
+     "title": "Uncrossed Lines",
+     "platform": "LeetCode",
+     "num": 1035,
+     "url": "https://leetcode.com/problemset/?search=Uncrossed%20Lines",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d29-s1",
+     "title": "Edit Distance",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Edit%20Distance",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d29-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 30,
+   "date": "2027-01-10",
+   "phase": "p3",
+   "oopsOrOsTopic": "Greedy",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d30-c1",
+     "title": "Maximum Subarray",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Maximum%20Subarray",
+     "verify": true,
+     "origin": "revision"
+    },
+    {
+     "id": "d30-c2",
+     "title": "Jump Game",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Jump%20Game",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d30-c3",
+     "title": "Maximize Sum After K Negations",
+     "platform": "LeetCode",
+     "num": 1005,
+     "url": "https://leetcode.com/problemset/?search=Maximize%20Sum%20After%20K%20Negations",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d30-c4",
+     "title": "Gas Station",
+     "platform": "LeetCode",
+     "num": 134,
+     "url": "https://leetcode.com/problemset/?search=Gas%20Station",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d30-s1",
+     "title": "Jump Game II",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Jump%20Game%20II",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d30-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 31,
+   "date": "2027-01-11",
+   "phase": "p3",
+   "oopsOrOsTopic": "Intervals, scheduling",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d31-c1",
+     "title": "Merge Intervals",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Merge%20Intervals",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d31-c2",
+     "title": "Non-overlapping Intervals",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Non-overlapping%20Intervals",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d31-c3",
+     "title": "Insert Interval",
+     "platform": "LeetCode",
+     "num": 57,
+     "url": "https://leetcode.com/problemset/?search=Insert%20Interval",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d31-c4",
+     "title": "Interval List Intersections",
+     "platform": "LeetCode",
+     "num": 986,
+     "url": "https://leetcode.com/problemset/?search=Interval%20List%20Intersections",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d31-s1",
+     "title": "Meeting Rooms II",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Meeting%20Rooms%20II",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d31-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 32,
+   "date": "2027-01-12",
+   "phase": "p3",
+   "oopsOrOsTopic": "Disjoint Set Union, MST",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d32-c1",
+     "title": "Redundant Connection",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Redundant%20Connection",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d32-c2",
+     "title": "Min Cost to Connect All Points",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Min%20Cost%20to%20Connect%20All%20Points",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d32-c3",
+     "title": "Satisfiability of Equality Equations",
+     "platform": "LeetCode",
+     "num": 990,
+     "url": "https://leetcode.com/problemset/?search=Satisfiability%20of%20Equality%20Equations",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d32-c4",
+     "title": "Accounts Merge",
+     "platform": "LeetCode",
+     "num": 721,
+     "url": "https://leetcode.com/problemset/?search=Accounts%20Merge",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d32-s1",
+     "title": "Minimum Spanning Tree",
+     "platform": "GeeksforGeeks",
+     "url": "https://www.geeksforgeeks.org/search/?gq=Minimum%20Spanning%20Tree",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d32-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 33,
+   "date": "2027-01-13",
+   "phase": "p3",
+   "oopsOrOsTopic": "Graphs, shortest paths",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d33-c1",
+     "title": "Network Delay Time",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Network%20Delay%20Time",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d33-c2",
+     "title": "Is Graph Bipartite?",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Is%20Graph%20Bipartite%3F",
+     "verify": true,
+     "origin": "original"
+    },
+    {
+     "id": "d33-c3",
+     "title": "Path with Maximum Probability",
+     "platform": "LeetCode",
+     "num": 1514,
+     "url": "https://leetcode.com/problemset/?search=Path%20with%20Maximum%20Probability",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d33-c4",
+     "title": "Find the City With the Smallest Number of Neighbours",
+     "platform": "LeetCode",
+     "num": 1334,
+     "url": "https://leetcode.com/problemset/?search=Find%20the%20City%20With%20the%20Smallest%20Number%20of%20Neighbours",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d33-s1",
+     "title": "Cheapest Flights Within K Stops",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Cheapest%20Flights%20Within%20K%20Stops",
+     "verify": true
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d33-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 34,
+   "date": "2027-01-14",
+   "phase": "p3",
+   "oopsOrOsTopic": "Revision",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d34-c1",
+     "title": "Coin Change",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Coin%20Change",
+     "verify": true,
+     "origin": "revision"
+    },
+    {
+     "id": "d34-c2",
+     "title": "Merge Intervals",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Merge%20Intervals",
+     "verify": true,
+     "origin": "revision"
+    },
+    {
+     "id": "d34-c3",
+     "title": "Longest Increasing Path in a Matrix",
+     "platform": "LeetCode",
+     "num": 329,
+     "url": "https://leetcode.com/problemset/?search=Longest%20Increasing%20Path%20in%20a%20Matrix",
+     "verify": true,
+     "origin": "added"
+    },
+    {
+     "id": "d34-c4",
+     "title": "Kth Smallest Element in a Sorted Matrix",
+     "platform": "LeetCode",
+     "num": 378,
+     "url": "https://leetcode.com/problemset/?search=Kth%20Smallest%20Element%20in%20a%20Sorted%20Matrix",
+     "verify": true,
+     "origin": "added"
+    }
+   ],
+   "stretch": [
+    {
+     "id": "d34-s1",
+     "title": "One timed mixed problem",
+     "platform": "Self"
+    }
+   ],
+   "tasks": [
+    {
+     "id": "d34-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 35,
+   "date": "2027-01-15",
+   "phase": "p4",
+   "oopsOrOsTopic": "Core CS MCQs, aptitude mock, mistake review",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d35-c1",
+     "title": "Mock problem 1",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/",
+     "verify": true,
+     "origin": "original",
+     "notes": "Mock: pick two from 128 Longest Consecutive Sequence, 543 Diameter of Binary Tree, 424 Longest Repeating Character Replacement"
+    },
+    {
+     "id": "d35-c2",
+     "title": "Mock problem 2",
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/",
+     "verify": true,
+     "origin": "original",
+     "notes": "Mock: pick two from 128 Longest Consecutive Sequence, 543 Diameter of Binary Tree, 424 Longest Repeating Character Replacement"
+    }
+   ],
+   "stretch": [],
+   "tasks": [
+    {
+     "id": "d35-subject",
+     "label": "Core CS MCQs, aptitude mock, mistake review",
+     "minutes": null,
+     "required": true
+    },
+    {
+     "id": "d35-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 36,
+   "date": "2027-01-16",
+   "phase": "p4",
+   "oopsOrOsTopic": "OOPS, OS, DBMS, CN and interview questions",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d36-c1",
+     "title": "Reattempt failed problem 1",
+     "platform": "Self",
+     "origin": "revision",
+     "notes": "Reattempt a previously failed problem, explaining your approach aloud"
+    },
+    {
+     "id": "d36-c2",
+     "title": "Reattempt failed problem 2",
+     "platform": "Self",
+     "origin": "revision",
+     "notes": "Reattempt a previously failed problem, explaining your approach aloud"
+    }
+   ],
+   "stretch": [],
+   "tasks": [
+    {
+     "id": "d36-subject",
+     "label": "OOPS, OS, DBMS, CN and interview questions",
+     "minutes": null,
+     "required": true
+    },
+    {
+     "id": "d36-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  },
+  {
+   "day": 37,
+   "date": "2027-01-17",
+   "phase": "p4",
+   "oopsOrOsTopic": "Core revision, aptitude test, resume and project explanations",
+   "dbmsCnTopic": "",
+   "aptitudeTopic": "",
+   "core": [
+    {
+     "id": "d37-c1",
+     "title": "Timed medium problem",
+     "platform": "Self",
+     "origin": "original",
+     "notes": "One timed medium problem"
+    },
+    {
+     "id": "d37-c2",
+     "title": "Easy-to-medium problem",
+     "platform": "Self",
+     "origin": "original",
+     "notes": "One easy-to-medium problem from your weakest topic"
+    }
+   ],
+   "stretch": [],
+   "tasks": [
+    {
+     "id": "d37-subject",
+     "label": "Core revision, aptitude test, resume and project explanations",
+     "minutes": null,
+     "required": true
+    },
+    {
+     "id": "d37-revise",
+     "label": "Revise yesterday's mistakes",
+     "minutes": 15,
+     "required": false
+    }
+   ]
+  }
+ ],
+ "buffer": [
+  {
+   "id": "b1",
+   "label": "B1",
+   "date": "2027-01-18",
+   "focus": "DP revision and Partition Equal Subset Sum reattempt",
+   "tasks": [
+    {
+     "id": "b1-t1",
+     "label": "DP revision",
+     "minutes": null,
+     "required": true
+    },
+    {
+     "id": "b1-t2",
+     "label": "Partition Equal Subset Sum reattempt",
+     "minutes": null,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "label": "B2",
+   "date": "2027-01-19",
+   "focus": "Graphs: Dijkstra, BFS, DFS, DSU",
+   "tasks": [
+    {
+     "id": "b2-t1",
+     "label": "Graphs: Dijkstra, BFS, DFS, DSU",
+     "minutes": null,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "label": "B3",
+   "date": "2027-01-20",
+   "focus": "Arrays, strings, hashing, two pointers, sliding window, prefix sums",
+   "tasks": [
+    {
+     "id": "b3-t1",
+     "label": "Arrays, strings, hashing, two pointers, sliding window, prefix sums",
+     "minutes": null,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "label": "B4",
+   "date": "2027-01-21",
+   "focus": "OOPS and C++ interview questions",
+   "tasks": [
+    {
+     "id": "b4-t1",
+     "label": "OOPS and C++ interview questions",
+     "minutes": null,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "label": "B5",
+   "date": "2027-01-22",
+   "focus": "OS and DBMS revision",
+   "tasks": [
+    {
+     "id": "b5-t1",
+     "label": "OS and DBMS revision",
+     "minutes": null,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "label": "B6",
+   "date": "2027-01-23",
+   "focus": "CN revision and timed aptitude mock",
+   "tasks": [
+    {
+     "id": "b6-t1",
+     "label": "CN revision and timed aptitude mock",
+     "minutes": null,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "b7",
+   "label": "B7",
+   "date": "2027-01-24",
+   "focus": "Full coding OA and technical interview simulation",
+   "tasks": [
+    {
+     "id": "b7-t1",
+     "label": "Timed full coding OA (two problems)",
+     "minutes": null,
+     "required": true
+    },
+    {
+     "id": "b7-t2",
+     "label": "Technical interview simulation",
+     "minutes": null,
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "b8",
+   "label": "B8",
+   "date": "2027-01-25",
+   "focus": "Resume, projects, HR questions, light revision",
+   "tasks": [
+    {
+     "id": "b8-t1",
+     "label": "Resume, projects, HR questions, light revision",
+     "minutes": null,
+     "required": true
+    }
+   ]
+  }
+ ],
+ "pools": [
+  {
+   "id": "w1",
+   "week": 1,
+   "phase": "p1",
+   "from": "2026-12-12",
+   "to": "2026-12-18",
+   "problems": [
+    {
+     "id": "pool-w1-1",
+     "title": "Move Zeroes",
+     "num": 283,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Move%20Zeroes",
+     "verify": true
+    },
+    {
+     "id": "pool-w1-2",
+     "title": "Merge Sorted Array",
+     "num": 88,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Merge%20Sorted%20Array",
+     "verify": true
+    },
+    {
+     "id": "pool-w1-3",
+     "title": "Majority Element",
+     "num": 169,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Majority%20Element",
+     "verify": true
+    },
+    {
+     "id": "pool-w1-4",
+     "title": "Squares of a Sorted Array",
+     "num": 977,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Squares%20of%20a%20Sorted%20Array",
+     "verify": true
+    },
+    {
+     "id": "pool-w1-5",
+     "title": "Rotate Array",
+     "num": 189,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Rotate%20Array",
+     "verify": true
+    },
+    {
+     "id": "pool-w1-6",
+     "title": "Valid Sudoku",
+     "num": 36,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Valid%20Sudoku",
+     "verify": true
+    },
+    {
+     "id": "pool-w1-7",
+     "title": "Valid Triangle Number",
+     "num": 611,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Valid%20Triangle%20Number",
+     "verify": true
+    },
+    {
+     "id": "pool-w1-8",
+     "title": "Max Consecutive Ones III",
+     "num": 1004,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Max%20Consecutive%20Ones%20III",
+     "verify": true
+    },
+    {
+     "id": "pool-w1-9",
+     "title": "Reverse String",
+     "num": 344,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Reverse%20String",
+     "verify": true
+    },
+    {
+     "id": "pool-w1-10",
+     "title": "Find All Numbers Disappeared in an Array",
+     "num": 448,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Find%20All%20Numbers%20Disappeared%20in%20an%20Array",
+     "verify": true
+    }
+   ]
+  },
+  {
+   "id": "w2",
+   "week": 2,
+   "phase": "p1",
+   "from": "2026-12-19",
+   "to": "2026-12-25",
+   "problems": [
+    {
+     "id": "pool-w2-1",
+     "title": "Find the Index of the First Occurrence in a String",
+     "num": 28,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Find%20the%20Index%20of%20the%20First%20Occurrence%20in%20a%20String",
+     "verify": true
+    },
+    {
+     "id": "pool-w2-2",
+     "title": "Ransom Note",
+     "num": 383,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Ransom%20Note",
+     "verify": true
+    },
+    {
+     "id": "pool-w2-3",
+     "title": "ZigZag Conversion",
+     "num": 6,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=ZigZag%20Conversion",
+     "verify": true
+    },
+    {
+     "id": "pool-w2-4",
+     "title": "Length of Last Word",
+     "num": 58,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Length%20of%20Last%20Word",
+     "verify": true
+    },
+    {
+     "id": "pool-w2-5",
+     "title": "Running Sum of 1d Array",
+     "num": 1480,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Running%20Sum%20of%201d%20Array",
+     "verify": true
+    },
+    {
+     "id": "pool-w2-6",
+     "title": "Range Sum Query 2D Immutable",
+     "num": 304,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Range%20Sum%20Query%202D%20Immutable",
+     "verify": true
+    },
+    {
+     "id": "pool-w2-7",
+     "title": "Search a 2D Matrix",
+     "num": 74,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Search%20a%202D%20Matrix",
+     "verify": true
+    },
+    {
+     "id": "pool-w2-8",
+     "title": "Find Peak Element",
+     "num": 162,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Find%20Peak%20Element",
+     "verify": true
+    },
+    {
+     "id": "pool-w2-9",
+     "title": "Missing Number",
+     "num": 268,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Missing%20Number",
+     "verify": true
+    },
+    {
+     "id": "pool-w2-10",
+     "title": "Sort an Array",
+     "num": 912,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Sort%20an%20Array",
+     "verify": true
+    }
+   ]
+  },
+  {
+   "id": "w3",
+   "week": 3,
+   "phase": "p2",
+   "from": "2026-12-26",
+   "to": "2027-01-01",
+   "problems": [
+    {
+     "id": "pool-w3-1",
+     "title": "Remove Duplicates from Sorted List",
+     "num": 83,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Remove%20Duplicates%20from%20Sorted%20List",
+     "verify": true
+    },
+    {
+     "id": "pool-w3-2",
+     "title": "Palindrome Linked List",
+     "num": 234,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Palindrome%20Linked%20List",
+     "verify": true
+    },
+    {
+     "id": "pool-w3-3",
+     "title": "Intersection of Two Linked Lists",
+     "num": 160,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Intersection%20of%20Two%20Linked%20Lists",
+     "verify": true
+    },
+    {
+     "id": "pool-w3-4",
+     "title": "Evaluate Reverse Polish Notation",
+     "num": 150,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Evaluate%20Reverse%20Polish%20Notation",
+     "verify": true
+    },
+    {
+     "id": "pool-w3-5",
+     "title": "Remove All Adjacent Duplicates In String",
+     "num": 1047,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Remove%20All%20Adjacent%20Duplicates%20In%20String",
+     "verify": true
+    },
+    {
+     "id": "pool-w3-6",
+     "title": "Next Greater Element II",
+     "num": 503,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Next%20Greater%20Element%20II",
+     "verify": true
+    },
+    {
+     "id": "pool-w3-7",
+     "title": "Binary Tree Inorder Traversal",
+     "num": 94,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Binary%20Tree%20Inorder%20Traversal",
+     "verify": true
+    },
+    {
+     "id": "pool-w3-8",
+     "title": "Symmetric Tree",
+     "num": 101,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Symmetric%20Tree",
+     "verify": true
+    },
+    {
+     "id": "pool-w3-9",
+     "title": "Same Tree",
+     "num": 100,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Same%20Tree",
+     "verify": true
+    },
+    {
+     "id": "pool-w3-10",
+     "title": "Word Search",
+     "num": 79,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Word%20Search",
+     "verify": true
+    }
+   ]
+  },
+  {
+   "id": "w4",
+   "week": 4,
+   "phase": "p3",
+   "from": "2027-01-02",
+   "to": "2027-01-08",
+   "problems": [
+    {
+     "id": "pool-w4-1",
+     "title": "Balanced Binary Tree",
+     "num": 110,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Balanced%20Binary%20Tree",
+     "verify": true
+    },
+    {
+     "id": "pool-w4-2",
+     "title": "Lowest Common Ancestor of a BST",
+     "num": 235,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Lowest%20Common%20Ancestor%20of%20a%20BST",
+     "verify": true
+    },
+    {
+     "id": "pool-w4-3",
+     "title": "Kth Largest Element in a Stream",
+     "num": 703,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Kth%20Largest%20Element%20in%20a%20Stream",
+     "verify": true
+    },
+    {
+     "id": "pool-w4-4",
+     "title": "Max Area of Island",
+     "num": 695,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Max%20Area%20of%20Island",
+     "verify": true
+    },
+    {
+     "id": "pool-w4-5",
+     "title": "Pacific Atlantic Water Flow",
+     "num": 417,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Pacific%20Atlantic%20Water%20Flow",
+     "verify": true
+    },
+    {
+     "id": "pool-w4-6",
+     "title": "Maximum Length of Pair Chain",
+     "num": 646,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Maximum%20Length%20of%20Pair%20Chain",
+     "verify": true
+    },
+    {
+     "id": "pool-w4-7",
+     "title": "Minimum Number of Arrows to Burst Balloons",
+     "num": 452,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Minimum%20Number%20of%20Arrows%20to%20Burst%20Balloons",
+     "verify": true
+    },
+    {
+     "id": "pool-w4-8",
+     "title": "Assign Cookies",
+     "num": 455,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Assign%20Cookies",
+     "verify": true
+    },
+    {
+     "id": "pool-w4-9",
+     "title": "Binary Tree Paths",
+     "num": 257,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Binary%20Tree%20Paths",
+     "verify": true
+    },
+    {
+     "id": "pool-w4-10",
+     "title": "Best Time to Buy and Sell Stock II",
+     "num": 122,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Best%20Time%20to%20Buy%20and%20Sell%20Stock%20II",
+     "verify": true
+    }
+   ]
+  },
+  {
+   "id": "w5",
+   "week": 5,
+   "phase": "p3",
+   "from": "2027-01-09",
+   "to": "2027-01-14",
+   "problems": [
+    {
+     "id": "pool-w5-1",
+     "title": "Pascal's Triangle",
+     "num": 118,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Pascal's%20Triangle",
+     "verify": true
+    },
+    {
+     "id": "pool-w5-2",
+     "title": "Triangle",
+     "num": 120,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Triangle",
+     "verify": true
+    },
+    {
+     "id": "pool-w5-3",
+     "title": "Maximum Product Subarray",
+     "num": 152,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Maximum%20Product%20Subarray",
+     "verify": true
+    },
+    {
+     "id": "pool-w5-4",
+     "title": "Maximal Square",
+     "num": 221,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Maximal%20Square",
+     "verify": true
+    },
+    {
+     "id": "pool-w5-5",
+     "title": "Best Time to Buy and Sell Stock with Cooldown",
+     "num": 309,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Best%20Time%20to%20Buy%20and%20Sell%20Stock%20with%20Cooldown",
+     "verify": true
+    },
+    {
+     "id": "pool-w5-6",
+     "title": "Word Break",
+     "num": 139,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Word%20Break",
+     "verify": true
+    },
+    {
+     "id": "pool-w5-7",
+     "title": "Wiggle Subsequence",
+     "num": 376,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Wiggle%20Subsequence",
+     "verify": true
+    },
+    {
+     "id": "pool-w5-8",
+     "title": "Number of Provinces",
+     "num": 547,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Number%20of%20Provinces",
+     "verify": true
+    },
+    {
+     "id": "pool-w5-9",
+     "title": "N-th Tribonacci Number",
+     "num": 1137,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=N-th%20Tribonacci%20Number",
+     "verify": true
+    },
+    {
+     "id": "pool-w5-10",
+     "title": "Integer Break",
+     "num": 343,
+     "platform": "LeetCode",
+     "url": "https://leetcode.com/problemset/?search=Integer%20Break",
+     "verify": true
+    }
+   ]
+  }
+ ],
+ "weeks": [
+  {
+   "id": "w1",
+   "label": "W1",
+   "from": "2026-12-12",
+   "to": "2026-12-18",
+   "poolWeek": 1,
+   "phase": "p1"
+  },
+  {
+   "id": "w2",
+   "label": "W2",
+   "from": "2026-12-19",
+   "to": "2026-12-25",
+   "poolWeek": 2,
+   "phase": "p1"
+  },
+  {
+   "id": "w3",
+   "label": "W3",
+   "from": "2026-12-26",
+   "to": "2027-01-01",
+   "poolWeek": 3,
+   "phase": "p2"
+  },
+  {
+   "id": "w4",
+   "label": "W4",
+   "from": "2027-01-02",
+   "to": "2027-01-08",
+   "poolWeek": 4,
+   "phase": "p3"
+  },
+  {
+   "id": "w5",
+   "label": "W5",
+   "from": "2027-01-09",
+   "to": "2027-01-14",
+   "poolWeek": 5,
+   "phase": "p3"
+  },
+  {
+   "id": "w6",
+   "label": "W6",
+   "from": "2027-01-15",
+   "to": "2027-01-17",
+   "poolWeek": null,
+   "phase": "p4"
+  },
+  {
+   "id": "wb",
+   "label": "Buffer",
+   "from": "2027-01-18",
+   "to": "2027-01-25",
+   "poolWeek": null,
+   "phase": "buffer"
+  }
+ ],
+ "topics": [
+  {
+   "id": "topic-subject-intro-to-oop-four-pillars",
+   "name": "Intro to OOP, four pillars",
+   "type": "subject",
+   "days": [
+    1
+   ]
+  },
+  {
+   "id": "topic-subject-classes-objects-constructors-destructors",
+   "name": "Classes, objects, constructors, destructors",
+   "type": "subject",
+   "days": [
+    2
+   ]
+  },
+  {
+   "id": "topic-subject-encapsulation-access-specifiers",
+   "name": "Encapsulation, access specifiers",
+   "type": "subject",
+   "days": [
+    3
+   ]
+  },
+  {
+   "id": "topic-subject-abstraction-pure-virtual-functions",
+   "name": "Abstraction, pure virtual functions",
+   "type": "subject",
+   "days": [
+    4
+   ]
+  },
+  {
+   "id": "topic-subject-inheritance-all-types",
+   "name": "Inheritance (all types)",
+   "type": "subject",
+   "days": [
+    5
+   ]
+  },
+  {
+   "id": "topic-subject-polymorphism",
+   "name": "Polymorphism",
+   "type": "subject",
+   "days": [
+    6
+   ]
+  },
+  {
+   "id": "topic-subject-overloading-vs-overriding",
+   "name": "Overloading vs overriding",
+   "type": "subject",
+   "days": [
+    7
+   ]
+  },
+  {
+   "id": "topic-subject-association-aggregation-composition",
+   "name": "Association, aggregation, composition",
+   "type": "subject",
+   "days": [
+    8
+   ]
+  },
+  {
+   "id": "topic-subject-abstract-classes-vs-interfaces",
+   "name": "Abstract classes vs interfaces",
+   "type": "subject",
+   "days": [
+    9
+   ]
+  },
+  {
+   "id": "topic-subject-static-const-this-friend",
+   "name": "static, const, this, friend",
+   "type": "subject",
+   "days": [
+    10
+   ]
+  },
+  {
+   "id": "topic-subject-exception-handling",
+   "name": "Exception handling",
+   "type": "subject",
+   "days": [
+    11
+   ]
+  },
+  {
+   "id": "topic-subject-object-lifecycle-copy-constructor-raii",
+   "name": "Object lifecycle, copy constructor, RAII",
+   "type": "subject",
+   "days": [
+    12
+   ]
+  },
+  {
+   "id": "topic-subject-solid-principles",
+   "name": "SOLID principles",
+   "type": "subject",
+   "days": [
+    13
+   ]
+  },
+  {
+   "id": "topic-subject-oops-revision-and-mock",
+   "name": "OOPS revision and mock",
+   "type": "subject",
+   "days": [
+    14
+   ]
+  },
+  {
+   "id": "topic-subject-os-intro-kernel-system-calls",
+   "name": "OS intro, kernel, system calls",
+   "type": "subject",
+   "days": [
+    15
+   ]
+  },
+  {
+   "id": "topic-subject-processes-pcb-context-switching",
+   "name": "Processes, PCB, context switching",
+   "type": "subject",
+   "days": [
+    16
+   ]
+  },
+  {
+   "id": "topic-subject-threads-multithreading",
+   "name": "Threads, multithreading",
+   "type": "subject",
+   "days": [
+    17
+   ]
+  },
+  {
+   "id": "topic-subject-cpu-scheduling",
+   "name": "CPU scheduling",
+   "type": "subject",
+   "days": [
+    18
+   ]
+  },
+  {
+   "id": "topic-subject-synchronisation",
+   "name": "Synchronisation",
+   "type": "subject",
+   "days": [
+    19
+   ]
+  },
+  {
+   "id": "topic-subject-deadlocks",
+   "name": "Deadlocks",
+   "type": "subject",
+   "days": [
+    20
+   ]
+  },
+  {
+   "id": "topic-subject-memory-management",
+   "name": "Memory management",
+   "type": "subject",
+   "days": [
+    21
+   ]
+  },
+  {
+   "id": "topic-subject-virtual-memory-page-replacement",
+   "name": "Virtual memory, page replacement",
+   "type": "subject",
+   "days": [
+    22
+   ]
+  },
+  {
+   "id": "topic-subject-file-systems-disk-scheduling",
+   "name": "File systems, disk scheduling",
+   "type": "subject",
+   "days": [
+    23
+   ]
+  },
+  {
+   "id": "topic-subject-os-revision-and-mock",
+   "name": "OS revision and mock",
+   "type": "subject",
+   "days": [
+    24
+   ]
+  },
+  {
+   "id": "topic-dsa-dp-intro-memoisation-tabulation",
+   "name": "DP intro, memoisation, tabulation",
+   "type": "dsa",
+   "days": [
+    25
+   ]
+  },
+  {
+   "id": "topic-dsa-1d-dp-state-and-transition",
+   "name": "1D DP, state and transition",
+   "type": "dsa",
+   "days": [
+    26
+   ]
+  },
+  {
+   "id": "topic-dsa-grid-dp",
+   "name": "Grid DP",
+   "type": "dsa",
+   "days": [
+    27
+   ]
+  },
+  {
+   "id": "topic-dsa-0-1-knapsack-subset-sum",
+   "name": "0/1 knapsack, subset sum",
+   "type": "dsa",
+   "days": [
+    28
+   ]
+  },
+  {
+   "id": "topic-dsa-lis-lcs-string-dp",
+   "name": "LIS, LCS, string DP",
+   "type": "dsa",
+   "days": [
+    29
+   ]
+  },
+  {
+   "id": "topic-dsa-greedy",
+   "name": "Greedy",
+   "type": "dsa",
+   "days": [
+    30
+   ]
+  },
+  {
+   "id": "topic-dsa-intervals-scheduling",
+   "name": "Intervals, scheduling",
+   "type": "dsa",
+   "days": [
+    31
+   ]
+  },
+  {
+   "id": "topic-dsa-disjoint-set-union-mst",
+   "name": "Disjoint Set Union, MST",
+   "type": "dsa",
+   "days": [
+    32
+   ]
+  },
+  {
+   "id": "topic-dsa-graphs-shortest-paths",
+   "name": "Graphs, shortest paths",
+   "type": "dsa",
+   "days": [
+    33
+   ]
+  },
+  {
+   "id": "topic-dsa-revision",
+   "name": "Revision",
+   "type": "dsa",
+   "days": [
+    34
+   ]
+  },
+  {
+   "id": "topic-subject-core-cs-mcqs-aptitude-mock-mistake-review",
+   "name": "Core CS MCQs, aptitude mock, mistake review",
+   "type": "subject",
+   "days": [
+    35
+   ]
+  },
+  {
+   "id": "topic-subject-oops-os-dbms-cn-and-interview-questions",
+   "name": "OOPS, OS, DBMS, CN and interview questions",
+   "type": "subject",
+   "days": [
+    36
+   ]
+  },
+  {
+   "id": "topic-subject-core-revision-aptitude-test-resume-and-project-explanations",
+   "name": "Core revision, aptitude test, resume and project explanations",
+   "type": "subject",
+   "days": [
+    37
+   ]
+  }
+ ]
+}
